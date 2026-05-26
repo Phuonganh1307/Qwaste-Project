@@ -112,7 +112,7 @@ export default function ErrorLoggingPage() {
         </Card>
 
         {/* History Table */}
-        <Card className="md:col-span-2 shadow-sm">
+        <Card className="md:col-span-2 shadow-sm     ">
           <CardHeader>
             <CardTitle>Recent Incident Logs</CardTitle>
             <CardDescription>Live feed of machine stoppages across the factory.</CardDescription>
