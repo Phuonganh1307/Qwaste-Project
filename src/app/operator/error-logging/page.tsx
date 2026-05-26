@@ -43,7 +43,7 @@ export default function ErrorLoggingPage() {
   const getErrorMaster = (id: string) => errorMasters.find(e => e.id === id);
 
   return (
-    <div className="flex flex-col gap-6 max-w-7xl mx-auto min-h-[calc(100vh-8rem)]">
+    <div className="flex flex-col gap-6 max-w-8xl mx-auto min-h-[calc(100vh-8rem)]">
       <div className="flex flex-col gap-2 border-b pb-4">
         <h1 className="text-2xl font-bold text-red-700 flex items-center gap-2">
           <AlertCircle className="h-6 w-6" />
